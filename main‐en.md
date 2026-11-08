@@ -68,10 +68,10 @@ Even if you’ve reached the highest possible rank and can’t climb any further
 ### Choosing a Troop Type
 At the start of the game, you must choose a preferred troop type; in this game, narrow specialization is more effective than a broad, generalized approach. Your chosen specialization dictates your playstyle:
 
-- Infantry(Berserkers): They deal low damage but are the most durable. They are the most frequently used units for garrisons and rallies, making them the best choice for beginners.
-- Cavalry: Highly mobile and capable of dealing significant damage. They are well-suited for open-field combat and raids behind enemy lines.
-- Archers(Axethrowers): Slow-moving and low in health, but they deal the highest damage in the game. They excel in positional play, operating from castles and towers.
-- Beast Riders: Not viable for play.
+- **Infantry(Berserkers)**: They deal low damage but are the most durable. They are the most frequently used units for garrisons and rallies, making them the best choice for beginners.
+- **Cavalry**: Highly mobile and capable of dealing significant damage. They are well-suited for open-field combat and raids behind enemy lines.
+- **Archers(Axethrowers)**: Slow-moving and low in health, but they deal the highest damage in the game. They excel in positional play, operating from castles and towers.
+- **Beast Riders**: Not viable for play.
 
 ### Counter-Types
 Each troop type has a specific "counter-type" that deals increased damage against it in battle. Infantry counters Cavalry, Cavalry counters Archers, and Archers counter Infantry. Riders act as a counter to all other troop types.

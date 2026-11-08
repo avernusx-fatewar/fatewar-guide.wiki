@@ -62,3 +62,55 @@ He often offers one or two speed-ups at a significant discount; I recommend buyi
 
 **Arena of Legends**
 Even if you’ve reached the highest possible rank and can’t climb any further, keep participating in battles—you’ll earn points that can be spent in the Arena shop.
+
+## Army Building
+
+### Choosing a Troop Type
+At the start of the game, you must choose a preferred troop type; in this game, narrow specialization is more effective than a broad, generalized approach. Your chosen specialization dictates your playstyle:
+
+- Infantry(Berserkers): They deal low damage but are the most durable. They are the most frequently used units for garrisons and rallies, making them the best choice for beginners.
+- Cavalry: Highly mobile and capable of dealing significant damage. They are well-suited for open-field combat and raids behind enemy lines.
+- Archers(Axethrowers): Slow-moving and low in health, but they deal the highest damage in the game. They excel in positional play, operating from castles and towers.
+- Beast Riders: Not viable for play.
+
+### Counter-Types
+Each troop type has a specific "counter-type" that deals increased damage against it in battle. Infantry counters Cavalry, Cavalry counters Archers, and Archers counter Infantry. Riders act as a counter to all other troop types.
+
+### Why Not Riders?
+Although Beast Riders possess the best base stats and serve as a counter to every other troop type, a player is limited to deploying only one march of Beast Riders in the field, in a rally, or within a garrison. Furthermore, training Beast Riders requires a specific consumable item — saddles — which are available only in limited quantities. This makes the permanent loss of Riders during sieges particularly painful.
+
+### Runes
+Runes should be selected based on your specific troop type. The general rule is to always equip runes that provide bonuses either exclusively to your primary troop type or to all troop types simultaneously. A green-tier rune that boosts your chosen troop type is always better than a red-tier rune for a troop type you do not use.
+
+Below, you will find a list of runes for each troop type, ranked from most useful to least useful. The general principle is as follows: prioritize runes that bolster the strengths of your chosen troop type, and only then add runes that address its weaknesses.
+
+Berserkers: increased defense and health, reduced incoming damage (including from counter-types), faster rage generation, increased damage output and attack, and higher movement speed.
+
+Cavalry: increased movement speed, attack, and damage output, faster rage generation, increased damage during the first 6 seconds of combat, and higher health.
+
+Archers: increased attack and damage output, faster rage generation, higher critical hit chance and damage, reduced incoming damage (including from counter-types), and higher movement speed.
+
+Runes that increase damage against Blackforged enemies should be equipped before attempting a Ancestral Trial and removed afterward.
+
+Runes designed for specific heroes are almost always less useful than general-purpose runes—unless you are highly experienced and have a very specific reason for using a hero-specific rune.
+
+### Heroes
+Heroes are deployed in pairs: a Commander and a Lieutenant. For the Commander, everything is active — talents, skills, and equipment. For the Lieutenant, only their skills are active. Therefore, the Commander is typically chosen based on their specialization in a specific troop type (or Balanced Commander type), while the Lieutenant can be any hero. Possible hero pairings are described below:
+
+#### Berserkers
+- Arthur + Freyja
+- Petra + Karl
+- Joan + Aska
+- Silvan + Ganglot
+
+#### Cavalry
+- Erin + Aska
+- Joan + Aska
+- Wukong + Arthur
+- Erin + Wukong
+- Reinhard + Selena
+
+#### Archers
+- Farhad + Joan/Erin
+- Helda + Roro/Erin/Morgana
+- Joan + Silvan/Aska/Oda

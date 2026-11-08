@@ -84,11 +84,11 @@ Runes should be selected based on your specific troop type. The general rule is 
 
 Below, you will find a list of runes for each troop type, ranked from most useful to least useful. The general principle is as follows: prioritize runes that bolster the strengths of your chosen troop type, and only then add runes that address its weaknesses.
 
-Berserkers: increased defense and health, reduced incoming damage (including from counter-types), faster rage generation, increased damage output and attack, and higher movement speed.
+**Berserkers**: increased defense and health, reduced incoming damage (including from counter-types), faster rage generation, increased damage output and attack, and higher movement speed.
 
-Cavalry: increased movement speed, attack, and damage output, faster rage generation, increased damage during the first 6 seconds of combat, and higher health.
+**Cavalry**: increased movement speed, attack, and damage output, faster rage generation, increased damage during the first 6 seconds of combat, and higher health.
 
-Archers: increased attack and damage output, faster rage generation, higher critical hit chance and damage, reduced incoming damage (including from counter-types), and higher movement speed.
+**Archers**: increased attack and damage output, faster rage generation, higher critical hit chance and damage, reduced incoming damage (including from counter-types), and higher movement speed.
 
 Runes that increase damage against Blackforged enemies should be equipped before attempting a Ancestral Trial and removed afterward.
 

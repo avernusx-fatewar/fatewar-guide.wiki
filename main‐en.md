@@ -79,6 +79,9 @@ Each troop type has a specific "counter-type" that deals increased damage agains
 ### Why Not Riders?
 Although Beast Riders possess the best base stats and serve as a counter to every other troop type, a player is limited to deploying only one march of Beast Riders in the field, in a rally, or within a garrison. Furthermore, training Beast Riders requires a specific consumable item — saddles — which are available only in limited quantities. This makes the permanent loss of Riders during sieges particularly painful.
 
+### Chietain's Artifacts
+Always upgrade the artifact that boosts your troops' primary stats first, at least within some color grade. Armor goes first, shield goes second for infantry, boots goes first, belt goes second for cavalry, sword goes first, helm goes second for archers. Don't upgrade other artifacts more than green-blue grade unless your main artifacts are not maxed.
+
 ### Runes
 Runes should be selected based on your specific troop type. The general rule is to always equip runes that provide bonuses either exclusively to your primary troop type or to all troop types simultaneously. A green-tier rune that boosts your chosen troop type is always better than a red-tier rune for a troop type you do not use.
 
